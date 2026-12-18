@@ -8,6 +8,8 @@
 
 This project was created to test the real-world capabilities of **Google AI Studio's Build Mode**, without ever delegating the application's architecture to AI. Every single step was guided methodically, defining requirements, user flows, technical constraints, and UX details, to see how far a structured, human-led approach can take AI-assisted development to build a reliable, fast, and clean tool.
 
+The project has since transitioned from Build Mode to standard AI-assisted development.
+
 ## Language and feature requests
 
 The application was originally designed and built in **Italian** and will remain so by default. However, the **Issues** tab is intentionally left open: if you actually use the tool and need English localization or specific features or improvements without modifying the code yourself, feel free to open an issue. Whenever I have spare time, I will do my best to review requests and bundle them into a future release.
