@@ -51,7 +51,7 @@ Deploy the generated `dist/` folder to any static hosting provider (Cloudflare P
 This is a demonstrative portfolio project and does not follow a traditional open-source collaborative workflow:
 
 - **No pull requests**: External PRs are not accepted, though the Issues tab remains open for feedback and feature requests
-- **Version-based commits**: History consists of consolidated commits per version rather than granular micro-commits
+- **Version-based commits**: History primarily consists of consolidated commits per version, though granular micro-commits may occur
 
 ## License
 
